@@ -31,7 +31,7 @@ libdir = @libdir@
 infodir = @infodir@
 mandir = @mandir@
 includedir = @includedir@
-oldincludedir = /usr/include
+oldincludedir = /usr/local/include/
 
 DESTDIR =
 

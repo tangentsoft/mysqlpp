@@ -124,4 +124,4 @@ to ensure that the MySQL++ API and your MySQL database are both
 working properly.  Also, [these examples][exr] give many examples of
 the proper use of MySQL++.
 
-[exr]: /doc/trunk/README-examples.txt
+[exr]: https://tangentsoft.com/mysqlpp/doc/trunk/README-examples.txt
